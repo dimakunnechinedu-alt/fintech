@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+    scroll-behavior: smooth;
+}
+
+#nonstop {
+    color:#0d6efd ;
+}
+#sign{
+    background-color: #0d6efd;
+    border-radius: 5px;
+}
+#sign a{
+    color: white;
+}
+#sec1{
+    background-color:  #0d6efd;
+}
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+.corporate{
+    font-size: 30px;
+    color: white;
+    margin: 1%;
+}
+
+
+.header h1{
+  color:#1e293b;
+}
+
+.header button{
+  padding:10px 15px;
+  border:none;
+  background: #38bdf8;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+  margin: 1%;
+  
+}
+
+.header button:hover{
+  background:#1d4ed8;
+}
+
+
+.search-box{
+  margin-bottom:20px;
+}
+
+.search-box input{
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+
+
+.table-container{
+  background:#fff;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+  overflow:hidden;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+th, td{
+  padding:15px;
+  text-align:left;
+  border-bottom:1px solid #eee;
+}
+
+th{
+  background:#f1f5f9;
+  color:#64748b;
+}
+
+
+.user{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.user img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+
+.status{
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+.active{
+  background:#dcfce7;
+  color:#16a34a;
+}
+
+.inactive{
+  background:#fee2e2;
+  color:#dc2626;
+}
+
+
+.actions button{
+  padding:6px 10px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+  margin-right:5px;
+}
+
+.edit{
+  background:#38bdf8;
+  color:#fff;
+}
+
+.delete{
+  background:#ef4444;
+  color:#fff;
+}
+
+.actions button:hover{
+  opacity:0.8;
+}
+
+#sec2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@media(max-width:768px){
+  th:nth-child(3), td:nth-child(3){
+    display:none;
+  }
+}
+.hero {
+     background: linear-gradient(135deg, #0d6efd, #0a58ca);
+     color: white;
+    padding: 100px 0;
+}
